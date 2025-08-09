@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro component with sign up form</title>
+    <link rel="shortcut icon" href="./images/favicon-32x32.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- container -->
+    <section class="container">
+        <!-- header section -->
+        <header class="intro">
+            <h1>Learn to code by watching others</h1>
+            <p>See how experienced developers solve problems in real-time. Watching scripted tutorials is great, 
+            but understanding how developers think is invaluable. </p>
+        </header>
+        <!-- hero section -->
+        <main class="hero">
+            <!-- form card -->
+            <div class="showcase">
+                <p><span>Try it free 7 days</span> then $20/mo. thereafter</p>
+            </div>
+            <section class="form-card"> 
+                <form action="/" method="POST" class="signup" id="signup">
+                    <!-- fistname -->
+                    <div class="input-field">
+                        <input type="text" name="firstname" id="firstname" class="input">
+                        <figure class="error">
+                            <img src="./images/icon-error.svg" alt="icon-error">
+                        </figure>
+                        <label for="fistname" class="placeholder" aria-readonly="true">First Name</label>
+                        <label for="fistname" class="worning"></label>
+                    </div>
+                    <!-- lastname -->
+                    <div class="input-field">
+                        <input type="text" name="lastname" id="lastname" class="input">
+                        <figure class="error" >
+                            <img src="./images/icon-error.svg" alt="icon-error">
+                        </figure>
+                        <label for="lastname" class="placeholder" aria-readonly="true">Last Name</label>
+                        <label for="lastname" class="worning"></label>
+                    </div>
+                    <!-- email -->
+                    <div class="input-field">
+                        <input type="email" name="email" id="email" class="input">
+                        <figure class="error">
+                            <img src="./images/icon-error.svg" alt="icon-error">
+                        </figure>
+                        <label for="email" class="placeholder" aria-readonly="true">Email Address</label>
+                        <label for="email" class="worning"></label>
+                    </div>
+                    <!-- password -->
+                    <div class="input-field">
+                        <input type="password" name="password" id="password" class="input">
+                        <figure class="error">
+                            <img src="./images/icon-error.svg" alt="icon-error">
+                        </figure>
+                        <label for="password" class="placeholder" aria-readonly="true">Password</label>
+                        <label for="password" class="worning"></label>
+                    </div>
+                    <!-- submit -->
+                    <button type="submit" class="submit">CLAIM YOUR FREE TRIAL</button>
+                    <!-- footer -->
+                    <p>By clicking the button, you are agreeing to our <span>Terms and Services</span></p>
+                </form>
+            </section>
+        </main>
+    </section>
+    <!-- javaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

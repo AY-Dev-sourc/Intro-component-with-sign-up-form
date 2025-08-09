@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Kumbh+Sans:wght@100..900&family=League+Spartan:wght@100..900&family=Lexend+Deca:wght@100..900&family=Manrope:wght@200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Overpass:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap');
+:root{
+    /* form colors */
+    --red400: hsl(0, 100%, 74%);
+    --green300: hsl(154, 59%, 61%);
+    --green400: hsl(154, 59%, 51%);
+    --green500: hsl(154, 59%, 41%);
+    /* title bg color */
+    --purple700: hsl(248, 32%, 49%);
+    /* text colors */
+    --Gray900: hsl(249, 10%, 26%);
+    --Purple350: hsl(246, 25%, 77%);
+    /* Weights */
+    --weight400: 400;
+    --weight500: 500;
+    --weight600: 600;
+    --weight700: 700;
+}
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+body{
+    background: url("./images/bg-intro-mobile.png") repeat-x center;
+    background-color: var(--red400);
+}
+/* container with flex box */
+.container{
+    width: clamp(20em,100%,28em);
+    margin: 0 auto;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 2em 1em;
+    gap: 4em;
+}
+.intro{
+    flex: 1;
+    padding: 3em 0;
+    text-align: center;
+}
+.hero{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+/* intro style */
+.intro{
+    color: #fff;
+}
+.intro h1{
+    margin-bottom: 1em;
+    font-weight: var(--weight700);
+    font-size: clamp(2rem,2vw,3rem);
+    text-shadow: 2px 2px 1px hsl(0, 0%, 90%,0.8);
+}
+.intro p{
+    font-weight: var(--weight500);
+    text-shadow: 1px 1px 1px hsl(0, 0%, 90%,0.6);
+}
+/* hero style */
+/* show case section */
+.showcase{
+    width: 100%;
+    height: 4em;
+    background-color: var(--purple700);
+    border-radius: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--Purple350);
+    box-shadow: 0 5px 0 hsl(0, 0%, 0%,0.2);
+    padding: 0 4em;
+    text-align: center;
+}
+.showcase p span{
+    color: #fff;
+}
+/* from section */
+.form-card{
+    width: 100%;
+    height: 90%;
+    padding: 1em 0;
+    border-radius: 1em;
+    background-color: #fff;
+    box-shadow: 0 5px 0 hsl(0, 0%, 0%,0.2);
+    padding: 2em;
+}
+/* signup style */
+.signup{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    gap: 2em;
+}
+.input-field{
+    flex: 1;
+    width: 100%;
+    position: relative;
+}
+.submit{
+    flex: 1;
+    width: 100%;
+}
+.signup p{
+    flex: 1;
+}
+/* input's style */
+.input{
+    width: 100%;
+    height: max(3em,100%);
+    outline: none;
+    border-radius: 5px;
+    border: 1px solid var(--Purple350);
+}
+.input:focus{
+    border: 1px solid var(--Gray900);
+    
+}
+/* submit style */
+.submit{
+    padding: 1em;
+    color: #fff;
+    background-color: var(--green400);
+    font-weight: var(--weight500);
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    border-bottom: 4px solid hsl(154, 59%, 41%);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.submit:hover{
+    background-color: var(--green300);
+}
+.submit:active{
+    background-color: var(--green500);
+    transform: translateY(4px)
+}
+.form-card p{
+    color: var(--Purple350);
+    font-weight: var(--weight400);
+    font-size: 0.75rem;
+    text-align: center;
+}
+.form-card p span{
+    color: var(--red400);
+    font-weight: var(--weight500);
+}
+/* transform using position */
+.form-card:hover{
+    transition: transform 0.5s ease;
+    transform: rotateY(-20deg) rotateX(10deg);
+}
+.showcase:hover{
+    transition: transform 0.4s ease;
+    transform: translateY(-0.8em);
+}
+.placeholder{
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translate(0%,-10%);
+    color: hsl(0, 0%, 10%,0.4);
+    font-size: 0.8em;
+    transition: transform 0.2s linear, background-color 0.8s ease;
+}
+.error{
+    position: absolute;
+    top: 50%;
+    left: 85%;
+    transform: translate(0%,-20%);
+}
+.worning{
+    color: var(--red400);
+    font-size: 0.8em;
+    position: absolute;
+    bottom: 0%;
+    right: 0%;
+    transform: translateY(180%);
+}
+.input:focus ~ .placeholder{
+    transform: translate(-10%,-110%) scale(0.8);
+    background-color: #fff;
+}
+.input.valid ~ .placeholder{
+    transform: translate(-10%,-110%) scale(0.8);
+    color: var(--green400);
+    background-color: #fff;
+}
+.input.invalid ~ .placeholder{
+    transform: translate(-10%,-110%) scale(0.8);
+    color: var(--red400 );
+    background-color: #fff;
+}
+.error{
+    display: none;
+}
+.show{
+    display: block;
+}
+
+@media screen and (min-width:58em){
+    body{
+        background: url('./images/bg-intro-desktop.png') no-repeat center;
+        background-color: var(--red400);
+    }
+    /* container with flex box*/
+    .container{
+        width: clamp(66em,100%,80em);
+        flex-direction: row;
+        padding: 3em 12em;
+    }
+    .intro{
+        padding: 7em 0; 
+        text-align: start;
+    }
+    /* intro style */
+    .intro h1{
+        font-size: clamp(3em,2vw,4em);
+    }
+    .intro p{
+        font-size: 0.9em;
+    }
+    /* hero style */
+    /* showcase section */
+    .showcase{
+        height: 10%;
+    }
+    /* form section */
+    /* signup style */
+    .signup{
+        gap: 1.2em;
+    }
+    /* input style */
+    /* submit style */
+    .submit{
+        padding: 0;
+    }
+    .form-card p {
+        font-size: 0.74rem;
+    }
+    /* transform using position */
+    .placeholder{
+        top: 100%;
+        left: 5%;
+    }
+    .error{
+        top: 50%;
+        left: 90%;
+        transform: translate(0%,-40%);
+    }
+    .worning{
+        font-size: 0.8em;
+        bottom: 0%;
+        right: 0%;
+        transform: translateY(90%);
+    }
+    .placeholder{
+    position: absolute;
+    top: 30%;
+    transform: translate(0%,0%);
+    }
+}
